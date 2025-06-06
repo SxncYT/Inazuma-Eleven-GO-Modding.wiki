@@ -68,15 +68,21 @@ This function displays the duel animation in a battle/match.
 * duel_type = duel animation script, refer to table (example: "vca0004")
 * map = the map used for the duel (example: "mv10b01")
 
+#### Duel Animations
 | Num | Name | Type |
 |-----|------|------|
 |1|???|vca0001|
 |2|???|vca0002|
 |3|Charge through|vca0003|
 |4|Pass by|vca0004|
-|5|Fighting Spirit summoning|vka0009|
-|6|Fighting Spirit shot|vkj0001|
 
+#### Fighting Spirit Animations
+* spirit_number = the Fighting Spirit number (example: vka0001 (Pegasus))
+
+| Num | Name | Type |
+|-----|------|------|
+|1|Fighting Spirit summoning|vka[spirit_number]|
+|2|Fighting Spirit shot|vkj0001|
 
 ### Code
 ```squirrel
@@ -84,4 +90,13 @@ CMND_INIT_SKILL_SCRIPT();
 SetChrPrmDetailForSkillScriptAtMatch([character_type], [number], [character_number]);
 SetChrPrmDetailForSkillScriptAtMatch("DEF", 1, "para_cp0150");
 RunSkillScript([duel_type], [map], 0, 0, false, false);
+```
+
+## Team Recovering
+These functions recover your team FP and/or TP.
+
+### Code
+```squirrel
+CMND_TEAM_GP_RECV_ALL();
+CMND_TEAM_TP_RECV_ALL();
 ```
