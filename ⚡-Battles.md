@@ -67,6 +67,7 @@ This function displays the duel animation in a battle/match.
 * character_number = character number (example: "para_cp0008")
 * duel_type = duel animation script, refer to table (example: "vca0004")
 * map = the map used for the duel (example: "mv10b01")
+* spirit_number = The Fighting Spirit number (example: 13 (Poseidon))
 
 #### Duel Animations
 | Num | Name | Type |
@@ -88,7 +89,7 @@ This function displays the duel animation in a battle/match.
 ```squirrel
 CMND_INIT_SKILL_SCRIPT();
 SetChrPrmDetailForSkillScriptAtMatch([character_type], [number], [character_number]);
-SetChrPrmDetailForSkillScriptAtMatch("DEF", 1, "para_cp0150");
+SetAvatarDetailForSkillScript([character_type], [spirit_number]);
 RunSkillScript([duel_type], [map], 0, 0, false, false);
 ```
 
