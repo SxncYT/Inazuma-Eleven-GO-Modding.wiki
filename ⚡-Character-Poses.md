@@ -1,5 +1,5 @@
 # ⚡ Character Poses
-this page includes all character poses used in the dialogues showing 3D models.
+This page shows a summary about code functions related to all character poses used in the dialogues with 3D models.
 
 ## Code
 * character_variable = character variable (example: hDavy)
