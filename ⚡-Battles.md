@@ -100,3 +100,15 @@ These functions recover your team FP and/or TP.
 CMND_TEAM_GP_RECV_ALL();
 CMND_TEAM_TP_RECV_ALL();
 ```
+
+## Start battle/match
+This function starts the battle/match.
+
+### Information
+* map = The map used for the battle/match (example: "mf10b01")
+* battle_script = The battle script used (example: "btl0007")
+
+### Code
+```squirrel
+CMND_SOCCER_BATTLE([map], [battle_script], {});
+```
