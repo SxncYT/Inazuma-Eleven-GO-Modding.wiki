@@ -1,5 +1,5 @@
 # ⚡ Icons
-This function is about the icons shown above a character's head to display emotion.
+This page shows a summary about code functions related to showing an icon above a character's head to display emotion.
 
 ## 💡 Lightbulb
 This is used when the character has an idea.
