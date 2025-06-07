@@ -68,14 +68,23 @@ This function displays the duel animation in a battle/match.
 * duel_type = duel animation script, refer to table (example: "vca0004")
 * map = the map used for the duel (example: "mv10b01")
 * spirit_number = The Fighting Spirit number (example: 13 (Poseidon))
+* outcome_type = boolean to decide whether you pass or are blocked (false: blocked / true: pass)
 
 #### Duel Animations
-| Num | Name | Type |
-|-----|------|------|
-|1|???|vca0001|
-|2|???|vca0002|
-|3|Charge through|vca0003|
-|4|Pass by|vca0004|
+| Num | Name | Type | True | False |
+|-----|------|------|------|-------|
+|1|Tackle steal / ???|vca0001|<img src="" width="auto" height="200"/>|<img src="" width="auto" height="200"/>|
+|2|Sliding steal / ???|vca0002|
+|3|Charge through / Charge block|vca0003|
+|4|Pass by / Sliding steal|vca0004|
+|5|Fighting Spirit charge|vca0005|
+|6|Fighting Spirit charge 2|vca0006|
+|7|Fighting Spirit charge 3|vca0007|
+|8|Fighting Spirit charge 4|vca0008|
+|9|Fighting Spirit charge 5|vca0009|
+|10|Fighting Spirit charge 6|vca0010|
+|11|Fighting Spirit charge 7|vca0011|
+|12|Fighting Spirit charge 8|vca0012|
 
 #### Fighting Spirit Animations
 * spirit_number = the Fighting Spirit number (example: vka0001 (Pegasus))
@@ -90,7 +99,7 @@ This function displays the duel animation in a battle/match.
 CMND_INIT_SKILL_SCRIPT();
 SetChrPrmDetailForSkillScriptAtMatch([character_type], [number], [character_number]);
 SetAvatarDetailForSkillScript([character_type], [spirit_number]);
-RunSkillScript([duel_type], [map], 0, 0, false, false);
+RunSkillScript([duel_type], [map], 0, 0, [outcome_type], false);
 ```
 
 ## Team Recovering
