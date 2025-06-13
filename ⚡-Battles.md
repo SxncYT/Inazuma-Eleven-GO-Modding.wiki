@@ -71,7 +71,7 @@ This function displays the duel animation in a battle/match.
 * outcome_type = boolean to decide whether you pass or are blocked (false: blocked / true: pass)
 
 #### Duel Animations
-| Num | Name | Type | True | False |
+| Num | Name | Type | False | True |
 |-----|------|------|------|-------|
 | 1   | Tackle steal / ??? | vca0001 | <img src="https://github.com/user-attachments/assets/893138d0-0727-4deb-b1d9-b6779fa6fa24" width="auto" height="200"/> | <img src="https://github.com/user-attachments/assets/807ab00a-ee3b-4f79-aac1-ef408d79fc97" width="auto" height="200"/> |
 | 2   | Sliding steal / ??? | vca0002 | <img src="https://github.com/user-attachments/assets/c40b417a-5cc2-4726-89ca-50210d22c418" width="auto" height="200"/> | <img src="https://github.com/user-attachments/assets/3c63138f-940c-4d25-b954-038ffc6b3ec5" width="auto" height="200"/> |
