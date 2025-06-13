@@ -9,11 +9,13 @@ This page shows a summary about code functions related to all character poses us
 * eyes_texture = refer to character texture
 * character_number = character number (example: "cp0150")
 
-`SetHiMdlPosAndMotID([character_variable], [screen_position], [
+```squirrel
+SetHiMdlPosAndMotID([character_variable], [screen_position], [
 		[character_num],
 		[mouth_texture],
 		[eyes_texture]
-	], [character_number]);`
+	], [character_number]);
+```
 
 | Num | Name | Preview |
 |-----|------|---------|
