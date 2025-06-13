@@ -73,18 +73,18 @@ This function displays the duel animation in a battle/match.
 #### Duel Animations
 | Num | Name | Type | True | False |
 |-----|------|------|------|-------|
-|1|Tackle steal / ???|vca0001|<img src="https://github.com/user-attachments/assets/893138d0-0727-4deb-b1d9-b6779fa6fa24" width="auto" height="200"/>|<img src="https://github.com/user-attachments/assets/807ab00a-ee3b-4f79-aac1-ef408d79fc97" width="auto" height="200"/>|
-|2|Sliding steal / ???|vca0002|<img src="" width="auto" height="200"/>|<img src="" width="auto" height="200"/>|
-|3|Charge through / Charge block|vca0003|<img src="" width="auto" height="200"/>|<img src="" width="auto" height="200"/>|
-|4|Pass by / Sliding steal|vca0004|<img src="" width="auto" height="200"/>|<img src="" width="auto" height="200"/>|
-|5|Fighting Spirit charge|vca0005|<img src="" width="auto" height="200"/>|<img src="" width="auto" height="200"/>|
-|6|Fighting Spirit charge 2|vca0006|<img src="" width="auto" height="200"/>|<img src="" width="auto" height="200"/>|
-|7|Fighting Spirit charge 3|vca0007|<img src="" width="auto" height="200"/>|<img src="" width="auto" height="200"/>|
-|8|Fighting Spirit charge 4|vca0008|<img src="" width="auto" height="200"/>|<img src="" width="auto" height="200"/>|
-|9|Fighting Spirit charge 5|vca0009|<img src="" width="auto" height="200"/>|<img src="" width="auto" height="200"/>|
-|10|Fighting Spirit charge 6|vca0010|<img src="" width="auto" height="200"/>|<img src="" width="auto" height="200"/>|
-|11|Fighting Spirit charge 7|vca0011|<img src="" width="auto" height="200"/>|<img src="" width="auto" height="200"/>|
-|12|Fighting Spirit charge 8|vca0012|<img src="" width="auto" height="200"/>|<img src="" width="auto" height="200"/>|
+| 1   | Tackle steal / ??? | vca0001 | <img src="https://github.com/user-attachments/assets/893138d0-0727-4deb-b1d9-b6779fa6fa24" width="auto" height="200"/> | <img src="https://github.com/user-attachments/assets/807ab00a-ee3b-4f79-aac1-ef408d79fc97" width="auto" height="200"/> |
+| 2   | Sliding steal / ??? | vca0002 | <img src="https://github.com/user-attachments/assets/c40b417a-5cc2-4726-89ca-50210d22c418" width="auto" height="200"/> | <img src="https://github.com/user-attachments/assets/3c63138f-940c-4d25-b954-038ffc6b3ec5" width="auto" height="200"/> |
+| 3   | Charge through / Charge block | vca0003 | <img src="https://github.com/user-attachments/assets/63b7c3de-2de2-4ab8-abc3-1d12cce6ca39" width="auto" height="200"/> | <img src="https://github.com/user-attachments/assets/ff58a389-e64f-4099-a74d-d07c7a557dc2" width="auto" height="200"/> |
+| 4   | Pass by / Sliding steal | vca0004 | <img src="https://github.com/user-attachments/assets/9e86e4b1-05ae-4376-a88f-d540196b2d7d" width="auto" height="200"/> | <img src="https://github.com/user-attachments/assets/3dbc8bf1-c315-448d-86ba-806dc4dbf495" width="auto" height="200"/> |
+| 5   | Fighting Spirit charge | vca0005 | <img src="https://github.com/user-attachments/assets/ce908ed6-fea3-4f32-a940-2f4dd1a36297" width="auto" height="200"/> | <img src="https://github.com/user-attachments/assets/a55c6258-5045-4993-9915-9248ed30494d" width="auto" height="200"/> |
+| 6   | Fighting Spirit charge 2 | vca0006 | <img src="https://github.com/user-attachments/assets/536fc1c3-4fbf-4645-b92e-df55c168a091" width="auto" height="200"/> | <img src="https://github.com/user-attachments/assets/f4f69856-4a10-47ac-8259-447bbb48808c" width="auto" height="200"/> |
+| 7   | Fighting Spirit charge 3 | vca0007 | <img src="https://github.com/user-attachments/assets/1f9106d8-8eeb-4b9b-a545-350dca80162f" width="auto" height="200"/> | <img src="https://github.com/user-attachments/assets/137a7a8f-7dc8-4aff-9561-7c4750074f84" width="auto" height="200"/> |
+| 8   | Fighting Spirit charge 4 | vca0008 | <img src="https://github.com/user-attachments/assets/0710bf6b-4781-468d-ba3d-89713263cf4c" width="auto" height="200"/> | <img src="https://github.com/user-attachments/assets/86fef314-231a-4018-a265-49a124cee6bc" width="auto" height="200"/> |
+| 9   | Fighting Spirit charge 5 | vca0009 | <img src="https://github.com/user-attachments/assets/d93454d2-3798-485e-a7ea-97d6cd514724" width="auto" height="200"/> | <img src="https://github.com/user-attachments/assets/2e26fd9d-4931-464b-8a68-3c2b89582d43" width="auto" height="200"/> |
+| 10  | Fighting Spirit charge 6 | vca0010 | <img src="https://github.com/user-attachments/assets/35550631-f216-4e1b-8ac2-14d474d00067" width="auto" height="200"/> | <img src="" width="auto" height="200"/> |
+| 11  | Fighting Spirit charge 7 | vca0011 | <img src="" width="auto" height="200"/> | <img src="" width="auto" height="200"/> |
+| 12  | Fighting Spirit charge 8 | vca0012 | <img src="" width="auto" height="200"/> | <img src="" width="auto" height="200"/> |
 
 #### Fighting Spirit Animations
 * spirit_number = the Fighting Spirit number (example: vka0001 (Pegasus))
