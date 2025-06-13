@@ -73,18 +73,18 @@ This function displays the duel animation in a battle/match.
 #### Duel Animations
 | Num | Name | Type | True | False |
 |-----|------|------|------|-------|
-|1|Tackle steal / ???|vca0001|<img src="" width="auto" height="200"/>|<img src="" width="auto" height="200"/>|
-|2|Sliding steal / ???|vca0002|
-|3|Charge through / Charge block|vca0003|
-|4|Pass by / Sliding steal|vca0004|
-|5|Fighting Spirit charge|vca0005|
-|6|Fighting Spirit charge 2|vca0006|
-|7|Fighting Spirit charge 3|vca0007|
-|8|Fighting Spirit charge 4|vca0008|
-|9|Fighting Spirit charge 5|vca0009|
-|10|Fighting Spirit charge 6|vca0010|
-|11|Fighting Spirit charge 7|vca0011|
-|12|Fighting Spirit charge 8|vca0012|
+|1|Tackle steal / ???|vca0001|<img src="https://github.com/user-attachments/assets/893138d0-0727-4deb-b1d9-b6779fa6fa24" width="auto" height="200"/>|<img src="https://github.com/user-attachments/assets/807ab00a-ee3b-4f79-aac1-ef408d79fc97" width="auto" height="200"/>|
+|2|Sliding steal / ???|vca0002|<img src="" width="auto" height="200"/>|<img src="" width="auto" height="200"/>|
+|3|Charge through / Charge block|vca0003|<img src="" width="auto" height="200"/>|<img src="" width="auto" height="200"/>|
+|4|Pass by / Sliding steal|vca0004|<img src="" width="auto" height="200"/>|<img src="" width="auto" height="200"/>|
+|5|Fighting Spirit charge|vca0005|<img src="" width="auto" height="200"/>|<img src="" width="auto" height="200"/>|
+|6|Fighting Spirit charge 2|vca0006|<img src="" width="auto" height="200"/>|<img src="" width="auto" height="200"/>|
+|7|Fighting Spirit charge 3|vca0007|<img src="" width="auto" height="200"/>|<img src="" width="auto" height="200"/>|
+|8|Fighting Spirit charge 4|vca0008|<img src="" width="auto" height="200"/>|<img src="" width="auto" height="200"/>|
+|9|Fighting Spirit charge 5|vca0009|<img src="" width="auto" height="200"/>|<img src="" width="auto" height="200"/>|
+|10|Fighting Spirit charge 6|vca0010|<img src="" width="auto" height="200"/>|<img src="" width="auto" height="200"/>|
+|11|Fighting Spirit charge 7|vca0011|<img src="" width="auto" height="200"/>|<img src="" width="auto" height="200"/>|
+|12|Fighting Spirit charge 8|vca0012|<img src="" width="auto" height="200"/>|<img src="" width="auto" height="200"/>|
 
 #### Fighting Spirit Animations
 * spirit_number = the Fighting Spirit number (example: vka0001 (Pegasus))
