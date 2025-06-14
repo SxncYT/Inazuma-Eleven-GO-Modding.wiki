@@ -41,6 +41,14 @@ This function assigns an uniform to the npc character.
 local Arion = ResetEvLowMdlForCharaPlayer(1);
 ```
 
+## StandEventCharaFadeWait
+This function fades the character in or out with a value.
+
+### Code
+```squirrel
+StandEventCharaFadeWait(Arion, 1.0);
+```
+
 ## SetCharaPosAndMotName
 This function positions the npc character on the map and assigns a standard motion.
 
