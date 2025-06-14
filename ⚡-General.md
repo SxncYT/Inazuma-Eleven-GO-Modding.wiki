@@ -21,7 +21,7 @@ WaitLoading([variable_name]);
 ```
 
 ## CMND_GET_CHARA_HANDLE
-This function store the player character.
+This function stores the player character.
 
 ### Code
 ```squirrel
