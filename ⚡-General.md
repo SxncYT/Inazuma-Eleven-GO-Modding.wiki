@@ -18,7 +18,7 @@ variable_name = the variable name of the image/character
 ### Code
 ```squirrel
 WaitLoading([variable_name]);
-```'
+```
 
 ## CMND_GET_CHARA_HANDLE
 This function store the player character.
