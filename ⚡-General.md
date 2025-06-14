@@ -18,6 +18,14 @@ variable_name = the variable name of the image/character
 ### Code
 ```squirrel
 WaitLoading([variable_name]);
+```'
+
+## CMND_GET_CHARA_HANDLE
+This function store the player character.
+
+### Code
+```squirrel
+local hArionL = CMND_GET_CHARA_HANDLE(GET_HANDLE_TYPE_CTRL_PC);
 ```
 
 ## CreateEvLowMdlForNumber
@@ -47,6 +55,18 @@ This function fades the character in or out with a value.
 ### Code
 ```squirrel
 StandEventCharaFadeWait(Arion, 1.0);
+```
+
+## CMND_SET_ENABLE
+This function enables/disables the character on the map.
+
+### Information
+* character_variable = the variable of the created npc/player
+* character_status = a boolean value to enable/disable the character (true: enable / false: disable)
+
+### Code
+```squirrel
+CMND_SET_ENABLE([character_variable], [character_status]);
 ```
 
 ## SetCharaPosAndMotName
