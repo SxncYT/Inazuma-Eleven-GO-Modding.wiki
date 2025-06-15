@@ -1,7 +1,7 @@
 # ⚡ Camera
 This page shows a summary about code functions related to the camera.
 
-## CMND_GET_ACT_CAMERA
+## ✦ CMND_GET_ACT_CAMERA
 This function get the scene camera.
 
 ### Code
@@ -9,7 +9,7 @@ This function get the scene camera.
 local hCam = CMND_GET_ACT_CAMERA();
 ```
 
-## CamCtrlInit
+## ✦ CamCtrlInit
 This function initializes the camera.
 
 ### Code
@@ -17,7 +17,7 @@ This function initializes the camera.
 CamCtrlInit(hCam);
 ```
 
-## CamCtrlSetPosRef
+## ✦ CamCtrlSetPosRef
 This function positions the camera for the scene.
 
 ### Information
