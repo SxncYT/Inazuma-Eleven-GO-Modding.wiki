@@ -136,7 +136,7 @@ CMND_CHR_TURN_AUTO_TRG(character_variable, target_variable, flag, speed)
 ## SetHiMdlPosAndMotID
 This function displays the 3D dialogue scene.
 
-### Code
+### Information
 * character_variable = character variable (example: hDavy)
 * character_position = EV_CHARA_POS_RIGHT / EV_CHARA_POS_LEFT
 * pose_id = refer to table num
@@ -144,6 +144,7 @@ This function displays the 3D dialogue scene.
 * eyes_texture = refer to character texture
 * character_id = character number (example: "cp0150")
 
+### Code
 ```squirrel
 SetHiMdlPosAndMotID(character_variable, character_position, [
 		pose_id,
