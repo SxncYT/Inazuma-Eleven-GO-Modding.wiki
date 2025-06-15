@@ -40,3 +40,36 @@ CamCtrlSetPosRef([camera_variable], [
 		[y_ref]
 	]);
 ```
+
+## ✦ SetExitRpgCamera
+This functions restore the camera to the default gameplay one.
+
+### Code
+```squirrel
+SetExitRpgCamera()
+```
+
+## ✦ CamCtrlExit
+This functions disables manual control of the camera.
+
+### Code
+```squirrel
+CamCtrlExit()
+```
+
+## ✦ CMND_DELETE_CAMERA
+This functions deletes the camera handle.
+
+### Code
+```squirrel
+CMND_DELETE_CAMERA(hCam)
+```
+
+## ✦ CMND_BRIGHT_FADE
+This functions fades screen brightness.
+
+### Code
+```squirrel
+CMND_BRIGHT_FADE(1)
+CMND_BRIGHT_FADE_ALL(1)
+```
