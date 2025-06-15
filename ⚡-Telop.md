@@ -20,3 +20,11 @@ screen = the screen placement of the tutorial (1: bottom / 2: top)
 ```squirrel
 ShowTutorial2(tutorial_id, screen);
 ```
+
+## ShowStoryChart
+This function shows the story progress chart.
+
+### Code
+```squirrel
+ShowStoryChart();
+```
