@@ -21,10 +21,26 @@ ReserveMapJump(map_warp, [
 	]);
 ```
 
+## CMND_CREATE_MAP
+This function creates a map.
+
+### Code
+```squirrel
+CMND_CREATE_MAP(mapId)
+```
+
 ## CMND_DELETE_MAP
 This function deletes the current overworld map.
 
 ### Code
 ```squirrel
 CMND_DELETE_MAP()
+```
+
+## CMND_ENABLE_MAP_LIGHT
+This function enables/disables the map lighting.
+
+### Code
+```squirrel
+CMND_ENABLE_MAP_LIGHT(bool)
 ```
