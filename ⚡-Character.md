@@ -5,7 +5,7 @@ This page shows a summary about code functions related to characters.
 This function stores the player character.
 
 ### Information
-* character_type = the player or npc. (player: GET_HANDLE_TYPE_CTRL_PC / npc: GET_HANDLE_TYPE_NPC)
+* character_type = the player or npc (player: GET_HANDLE_TYPE_CTRL_PC / npc: GET_HANDLE_TYPE_NPC)
 * character_id = the npc id (only use this parameter when the handle is a npc)
 
 ### Code
