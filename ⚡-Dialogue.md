@@ -1,7 +1,7 @@
 # ⚡ Dialogue
 This page shows a summary about code functions related to dialogue.
 
-## Create Speech
+## CreateSpeech
 This function runs a dialogue line.
 
 ### Information
