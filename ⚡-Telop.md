@@ -48,3 +48,15 @@ This function shows the story progress chart.
 ```squirrel
 ShowStoryChart();
 ```
+
+## PlayMovie
+This function plays a cutscene video.
+
+### Information
+* scene_script = the script file of the scene playing (example: "scene06")
+* scene_audio = the audio used for the scene playing (example: "a4m04a")
+
+### Code
+```squirrel
+PlayMovie(scene_script, scene_audio, false, false, false, EV_MOVIE_FADE_IN);
+```
