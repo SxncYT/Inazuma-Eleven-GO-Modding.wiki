@@ -1,0 +1,15 @@
+# ⚡ Save
+This page shows a summary about code functions related to savefiles.
+
+## SaveRun
+This function give the option to save the game.
+
+### Information
+param = ??? (example: 2)
+saved_map = the map assigned to the save (example: "mr10b01")
+saved_position = the player position on the map (example: 0,0,20)
+
+### Code
+```squirrel
+SaveRun(param, saved_map, [saved_position]);
+```
