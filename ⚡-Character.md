@@ -4,9 +4,13 @@ This page shows a summary about code functions related to characters.
 ## CMND_GET_CHARA_HANDLE
 This function stores the player character.
 
+### Information
+character_type = the player or npc. (player: GET_HANDLE_TYPE_CTRL_PC / npc: GET_HANDLE_TYPE_NPC)
+character_id = the npc id (only use this parameter when the handle is a npc)
+
 ### Code
 ```squirrel
-local hArionL = CMND_GET_CHARA_HANDLE(GET_HANDLE_TYPE_CTRL_PC);
+local hArionL = CMND_GET_CHARA_HANDLE(character_type, character_id);
 ```
 
 ## CreateEvLowMdlForNumber
