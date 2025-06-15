@@ -122,3 +122,103 @@ This function starts the battle/match.
 ```squirrel
 CMND_SOCCER_BATTLE([map], [battle_script], {});
 ```
+
+## CMND_BTL_DISABLE_RETURN_MENU
+This function disables the return menu
+
+### Code
+```squirrel
+CMND_BTL_DISABLE_RETURN_MENU(menuId)
+```
+
+## CMND_BTL_STOP_AI
+This function stops the AI.
+
+### Code
+```squirrel
+CMND_BTL_STOP_AI(entity)
+```
+
+## CMND_BTL_SET_PURPOSE
+This function activates a match objective.
+
+### Information
+
+### Code
+```squirrel
+CMND_BTL_SET_PURPOSE(team, id, show, p4, p5)
+```
+
+## CMND_BTL_SET_PURPOSETEXT
+This function activates a match objective text.
+
+### Information
+
+### Code
+```squirrel
+CMND_BTL_SET_PURPOSETEXT(show, textId, charaId)
+```
+
+## CMND_BTL_SET_KESHIN_INVINCIBLE
+This function turns a Fighting Spirit invincible.
+
+### Code
+```squirrel
+CMND_BTL_SET_KESHIN_INVINCIBLE(bool, charaId)
+```
+
+## CMND_BTL_ADD_MEMBER
+This function add a temporary character to your team.
+
+### Code
+```squirrel
+CMND_BTL_ADD_MEMBER(team, charaId)
+```
+
+## CMND_BTL_ADD_POINT
+This function adjusts the team's score.
+
+### Code
+```squirrel
+CMND_BTL_ADD_POINT(team, points)
+```
+
+## CMND_BTL_CHANGE_UNIFORM
+This function changes the uniform of a character.
+
+### Code
+```squirrel
+CMND_BTL_CHANGE_UNIFORM(team, uniformId)
+```
+
+## CMND_BTL_CHANGR_MEMBER_POS
+This function positions a character on the field.
+
+### Code
+```squirrel
+CMND_BTL_CHANGR_MEMBER_POS(team, charaId, [x,y,rot])
+```
+
+## CMND_BTL_END_MATCH
+This function ends the match.
+
+### Code
+```squirrel
+CMND_BTL_END_MATCH()
+```
+
+## CMND_BTL_GET_AVATER_NUM
+This function returns the amount of Fighting Spirits on the field.
+
+### Code
+```squirrel
+CMND_BTL_GET_AVATER_NUM()
+```
+
+## CMND_BTL_ACTIVE_TORNADE
+This function activates or deactivates the tornado effect on the field.
+
+### Code
+```squirrel
+CMND_BTL_ACTIVE_TORNADE(enable)
+```
