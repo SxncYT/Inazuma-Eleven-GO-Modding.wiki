@@ -1,3 +1,5 @@
+# ⚡ Sound
+This page shows a summary about code functions related to sound.
 
 ## CMND_SND_OPEN_BGM
 This function reads a soundtrack.
