@@ -10,7 +10,7 @@ This function gives an item to the player.
 
 ### Code
 ```squirrel
-RunGetItem([item_number], [item_quantity]);
+RunGetItem(item_number, item_quantity);
 ```
 
 ## CMND_ADD_ITEM
@@ -22,7 +22,7 @@ This function add an item to the inventory.
 
 ### Code
 ```squirrel
-CMND_ADD_ITEM([item_number], [item_quantity])
+CMND_ADD_ITEM(item_number, item_quantity)
 ```
 
 ## CMND_DEL_ITEM
@@ -34,5 +34,5 @@ This function deletes an item in the inventory.
 
 ### Code
 ```squirrel
-CMND_DEL_ITEM([item_number], [item_quantity])
+CMND_DEL_ITEM(item_number, item_quantity)
 ```
