@@ -1,2 +1,25 @@
 # ⚡ Party
 This page shows a summary about code functions related to battles/matches.
+
+## AddParty
+This functions add a character to your party.
+
+### Information
+* character_id = the character id
+* param_1 = ???
+* param_2 = ???
+* param_3 = ???
+* level = the level of the character
+
+### Code
+```squirrel
+AddParty(character_id, param_1, param_2, param_3, level)
+```
+
+## CMND_ADD_PARTY
+This function add a npc to your party.
+
+### Code
+```squirrel
+CMND_ADD_PARTY(charaId)
+```
