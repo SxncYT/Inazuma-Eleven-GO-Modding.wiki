@@ -1,6 +1,26 @@
 # ⚡ Telop
 This page shows a summary about code functions related to images shown on the screen.
 
+## CMND_LOAD_IMAGE
+This function loads a background image.
+
+### Information
+* image_name = the name for the image (example: "\x008cx\x008d\x0090\x0094w\x008ci")
+* image_path = the path of the image (example: "data/img/cut0106.xi")
+
+### Code
+```squirrel
+local hImg3 = CMND_LOAD_IMAGE(image_name, image_path);
+```
+
+## CMND_DELETE_IMAGE
+This function deletes an image.
+
+### Code
+```squirrel
+CMND_DELETE_IMAGE(hImg3);
+```
+
 ## ChapterTitleCall
 This function shows the chapter title screen.
 
