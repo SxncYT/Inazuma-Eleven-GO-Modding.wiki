@@ -1,7 +1,7 @@
 # ⚡ Battle
 This page shows a summary about code functions related to battles/matches.
 
-## Encounter Bolt
+## EncountEffect
 This function shows the lightning bolt that appears before a battle/match.
 
 ### Code
@@ -9,7 +9,7 @@ This function shows the lightning bolt that appears before a battle/match.
 EncountEffect();
 ```
 
-## Position Lock
+## CMND_BTL_SET_POS_LOCK
 This function forces characters from a team to be locked in place and not be subsituted.
 
 ### Information
@@ -19,10 +19,10 @@ This function forces characters from a team to be locked in place and not be sub
 
 ### Code
 ```squirrel
-CMND_BTL_SET_POS_LOCK([status], [character_number], [position_lock]);
+CMND_BTL_SET_POS_LOCK(status, character_number, position_lock);
 ```
 
-## Position All
+## CMND_SET_SOCCER_POSITION_ALL
 This function positiones all teams characters.
 
 ```squirrel
@@ -46,7 +46,7 @@ CMND_SET_SOCCER_POSITION_ALL([
 	]);
 ```
 
-## Battle Check
+## CMND_BTL_IS_MATCH_MEMBER
 This function checks whether a character is part of the battle/match.
 
 ### Information
@@ -55,7 +55,7 @@ This function checks whether a character is part of the battle/match.
 
 ### Code
 ```squirrel
-CMND_BTL_IS_MATCH_MEMBER([team], [character_number]);
+CMND_BTL_IS_MATCH_MEMBER(team, character_number);
 ```
 
 ## Duel Animation
@@ -102,7 +102,7 @@ SetAvatarDetailForSkillScript([character_type], [spirit_number]);
 RunSkillScript([duel_type], [map], 0, 0, [outcome_type], false);
 ```
 
-## Team Recovering
+## CMND_TEAM_GP/TP_RECV_ALL
 These functions recover your team FP and/or TP.
 
 ### Code
@@ -111,7 +111,7 @@ CMND_TEAM_GP_RECV_ALL();
 CMND_TEAM_TP_RECV_ALL();
 ```
 
-## Start battle/match
+## CMND_SOCCER_BATTLE
 This function starts the battle/match.
 
 ### Information
@@ -120,7 +120,7 @@ This function starts the battle/match.
 
 ### Code
 ```squirrel
-CMND_SOCCER_BATTLE([map], [battle_script], {});
+CMND_SOCCER_BATTLE(map, battle_script, {});
 ```
 
 ## CMND_BTL_DISABLE_RETURN_MENU
