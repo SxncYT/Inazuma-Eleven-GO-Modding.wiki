@@ -31,13 +31,13 @@ This function positions the camera for the scene.
 
 ### Code
 ```squirrel
-CamCtrlSetPosRef([camera_variable], [
-		[x_position],
-		[z_position],
-		[y_position],
-		[x_ref],
-		[z_ref],
-		[y_ref]
+CamCtrlSetPosRef(camera_variable, [
+		x_position,
+		z_position,
+		y_position,
+		x_ref,
+		z_ref,
+		y_ref
 	]);
 ```
 
