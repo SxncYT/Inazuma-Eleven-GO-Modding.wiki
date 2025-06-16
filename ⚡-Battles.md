@@ -66,16 +66,40 @@ This function starts the skill scene.
 CMND_INIT_SKILL_SCRIPT();
 ```
 
-## Duel Animation
-This function displays the duel animation in a battle/match.
+## SetChrPrmDetailForSkillScriptAtMatch
+This function sets up the character for the skill scene.
 
 ### Information
 * character_type = the type character role ("ATK"/"DEF")
 * number = ??? (0 / 1)
 * character_number = character number (example: "para_cp0008")
+
+### Code
+```squirrel
+SetChrPrmDetailForSkillScriptAtMatch(character_type, number, character_number);
+```
+
+## SetAvatarDetailForSkillScript
+This function loads a Fighting Spirit for the skill scene.
+
+### Information
+* character_type = the type character role ("ATK"/"DEF")
+* spirit_number = the Fighting Spirit number (example: vka0001 (Pegasus))
+
+### Code
+```squirrel
+SetAvatarDetailForSkillScript(character_type, spirit_number);
+```
+
+## RunSkillScript
+This function runs the skill scene with the loaded objects.
+
+### Information
+* duel_type = duel animation script, refer to table (example: "vca0004")
+* map = the map used for the duel (example: "mv10b01")
+* outcome_type = boolean to decide whether you pass or are blocked (false: blocked / true: pass)
 * spirit_number = The Fighting Spirit number (example: 13 (Poseidon))
 
-#### Duel Animations
 |Num|Type|False|True|
 |---|----|-----|----|
 |1|vca0001|<img src="https://github.com/user-attachments/assets/9a3bd800-540a-41d0-b3c2-6113176dd483" width="200" height="auto" />|<img src="https://github.com/user-attachments/assets/99897bec-bf6d-4b1d-9348-8103184848b7" width="200" height="auto" />|
@@ -92,35 +116,10 @@ This function displays the duel animation in a battle/match.
 |12|vca0012|<img src="https://github.com/user-attachments/assets/7732f171-6ca9-4f83-bd53-b87a659bc629" width="200" height="auto" />|<img src="https://github.com/user-attachments/assets/eac93c77-827c-4889-8a1d-c6111017c482" width="200" height="auto" />|
 |13|vca0013|<img src="https://github.com/user-attachments/assets/40caceec-7e3a-4607-a604-0698434bd694" width="200" height="auto" />|<img src="https://github.com/user-attachments/assets/fd13b6fe-2846-4928-80d0-e5edfb8af9ad" width="200" height="auto" />|
 
-### Code
-```squirrel
-SetChrPrmDetailForSkillScriptAtMatch(character_type, number, character_number);
-```
-
-## SetAvatarDetailForSkillScript
-This function loads a Fighting Spirit for the skill scene.
-
-### Information
-* character_type = the type character role ("ATK"/"DEF")
-* spirit_number = the Fighting Spirit number (example: vka0001 (Pegasus))
-
 | Num | Name | Type |
 |-----|------|------|
 |1|Fighting Spirit summoning|vka[spirit_number]|
 |2|Fighting Spirit shot|vkj0001|
-
-### Code
-```squirrel
-SetAvatarDetailForSkillScript(character_type, spirit_number);
-```
-
-## RunSkillScript
-This function runs the skill scene with the loaded objects.
-
-### Information
-* duel_type = duel animation script, refer to table (example: "vca0004")
-* map = the map used for the duel (example: "mv10b01")
-* outcome_type = boolean to decide whether you pass or are blocked (false: blocked / true: pass)
 
 ### Code
 ```squirrel
