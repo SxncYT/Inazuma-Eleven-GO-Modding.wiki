@@ -71,7 +71,7 @@ This function sets up the character for the skill scene.
 
 ### Information
 * character_type = the type character role ("ATK"/"DEF")
-* team_side = ??? (0: player team / 1: opponent team)
+* team_side = the character of a team (0: player team / 1: opponent team)
 * character_number = character number (example: "para_cp0008")
 
 ### Code
