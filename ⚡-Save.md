@@ -2,7 +2,7 @@
 This page shows a summary about code functions related to savefiles.
 
 ## SaveRun
-This function give the option to save the game.
+This function gives the option to save the game.
 
 ### Information
 * param = ??? (example: 2)
