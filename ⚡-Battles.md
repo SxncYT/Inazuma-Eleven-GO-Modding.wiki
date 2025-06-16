@@ -71,12 +71,12 @@ This function sets up the character for the skill scene.
 
 ### Information
 * character_type = the type character role ("ATK"/"DEF")
-* number = ??? (0 / 1)
+* team_side = ??? (0: player team / 1: opponent team)
 * character_number = character number (example: "para_cp0008")
 
 ### Code
 ```squirrel
-SetChrPrmDetailForSkillScriptAtMatch(character_type, number, character_number);
+SetChrPrmDetailForSkillScriptAtMatch(character_type, team_side, character_number);
 ```
 
 ## SetAvatarDetailForSkillScript
