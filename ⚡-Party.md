@@ -2,7 +2,7 @@
 This page shows a summary about code functions related to battles/matches.
 
 ## AddParty
-This functions add a character to your party.
+This function add a character to your party.
 
 ### Information
 * character_id = the character id
