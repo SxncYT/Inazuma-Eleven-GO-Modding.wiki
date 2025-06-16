@@ -58,6 +58,14 @@ This function checks whether a character is part of the battle/match.
 CMND_BTL_IS_MATCH_MEMBER(team, character_number);
 ```
 
+## CMND_INIT_SKILL_SCRIPT
+This function starts the skill scene.
+
+### Code
+```squirrel
+CMND_INIT_SKILL_SCRIPT();
+```
+
 ## Duel Animation
 This function displays the duel animation in a battle/match.
 
@@ -65,10 +73,7 @@ This function displays the duel animation in a battle/match.
 * character_type = the type character role ("ATK"/"DEF")
 * number = ??? (0 / 1)
 * character_number = character number (example: "para_cp0008")
-* duel_type = duel animation script, refer to table (example: "vca0004")
-* map = the map used for the duel (example: "mv10b01")
 * spirit_number = The Fighting Spirit number (example: 13 (Poseidon))
-* outcome_type = boolean to decide whether you pass or are blocked (false: blocked / true: pass)
 
 #### Duel Animations
 |Num|Type|False|True|
@@ -87,7 +92,16 @@ This function displays the duel animation in a battle/match.
 |12|vca0012|<img src="https://github.com/user-attachments/assets/7732f171-6ca9-4f83-bd53-b87a659bc629" width="200" height="auto" />|<img src="https://github.com/user-attachments/assets/eac93c77-827c-4889-8a1d-c6111017c482" width="200" height="auto" />|
 |13|vca0013|<img src="https://github.com/user-attachments/assets/40caceec-7e3a-4607-a604-0698434bd694" width="200" height="auto" />|<img src="https://github.com/user-attachments/assets/fd13b6fe-2846-4928-80d0-e5edfb8af9ad" width="200" height="auto" />|
 
-#### Fighting Spirit Animations
+### Code
+```squirrel
+SetChrPrmDetailForSkillScriptAtMatch(character_type, number, character_number);
+```
+
+## SetAvatarDetailForSkillScript
+This function loads a Fighting Spirit for the skill scene.
+
+### Information
+* character_type = the type character role ("ATK"/"DEF")
 * spirit_number = the Fighting Spirit number (example: vka0001 (Pegasus))
 
 | Num | Name | Type |
@@ -97,18 +111,35 @@ This function displays the duel animation in a battle/match.
 
 ### Code
 ```squirrel
-CMND_INIT_SKILL_SCRIPT();
-SetChrPrmDetailForSkillScriptAtMatch([character_type], [number], [character_number]);
-SetAvatarDetailForSkillScript([character_type], [spirit_number]);
-RunSkillScript([duel_type], [map], 0, 0, [outcome_type], false);
+SetAvatarDetailForSkillScript(character_type, spirit_number);
 ```
 
-## CMND_TEAM_GP/TP_RECV_ALL
-These functions recover your team FP and/or TP.
+## RunSkillScript
+This function runs the skill scene with the loaded objects.
+
+### Information
+* duel_type = duel animation script, refer to table (example: "vca0004")
+* map = the map used for the duel (example: "mv10b01")
+* outcome_type = boolean to decide whether you pass or are blocked (false: blocked / true: pass)
+
+### Code
+```squirrel
+RunSkillScript(duel_type, map, 0, 0, outcome_type, false);
+```
+
+## CMND_TEAM_GP_RECV_ALL
+This function recovers your team GP/FP.
 
 ### Code
 ```squirrel
 CMND_TEAM_GP_RECV_ALL();
+```
+
+## CMND_TEAM_TP_RECV_ALL
+This function recovers your team TP.
+
+### Code
+```squirrel
 CMND_TEAM_TP_RECV_ALL();
 ```
 
