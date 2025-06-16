@@ -71,20 +71,21 @@ This function displays the duel animation in a battle/match.
 * outcome_type = boolean to decide whether you pass or are blocked (false: blocked / true: pass)
 
 #### Duel Animations
-| Num | Name | Type | False | True |
-|-----|------|------|------|-------|
-| 1   | Tackle steal / ??? | vca0001 | <img src="https://github.com/user-attachments/assets/893138d0-0727-4deb-b1d9-b6779fa6fa24" width="auto" height="200"/> | <img src="https://github.com/user-attachments/assets/807ab00a-ee3b-4f79-aac1-ef408d79fc97" width="auto" height="200"/> |
-| 2   | Sliding steal / ??? | vca0002 | <img src="https://github.com/user-attachments/assets/c40b417a-5cc2-4726-89ca-50210d22c418" width="auto" height="200"/> | <img src="https://github.com/user-attachments/assets/3c63138f-940c-4d25-b954-038ffc6b3ec5" width="auto" height="200"/> |
-| 3   | Charge through / Charge block | vca0003 | <img src="https://github.com/user-attachments/assets/63b7c3de-2de2-4ab8-abc3-1d12cce6ca39" width="auto" height="200"/> | <img src="https://github.com/user-attachments/assets/ff58a389-e64f-4099-a74d-d07c7a557dc2" width="auto" height="200"/> |
-| 4   | Pass by / Sliding steal | vca0004 | <img src="https://github.com/user-attachments/assets/9e86e4b1-05ae-4376-a88f-d540196b2d7d" width="auto" height="200"/> | <img src="https://github.com/user-attachments/assets/3dbc8bf1-c315-448d-86ba-806dc4dbf495" width="auto" height="200"/> |
-| 5   | Fighting Spirit charge | vca0005 | <img src="https://github.com/user-attachments/assets/ce908ed6-fea3-4f32-a940-2f4dd1a36297" width="auto" height="200"/> | <img src="https://github.com/user-attachments/assets/a55c6258-5045-4993-9915-9248ed30494d" width="auto" height="200"/> |
-| 6   | Fighting Spirit charge 2 | vca0006 | <img src="https://github.com/user-attachments/assets/536fc1c3-4fbf-4645-b92e-df55c168a091" width="auto" height="200"/> | <img src="https://github.com/user-attachments/assets/f4f69856-4a10-47ac-8259-447bbb48808c" width="auto" height="200"/> |
-| 7   | Fighting Spirit charge 3 | vca0007 | <img src="https://github.com/user-attachments/assets/1f9106d8-8eeb-4b9b-a545-350dca80162f" width="auto" height="200"/> | <img src="https://github.com/user-attachments/assets/137a7a8f-7dc8-4aff-9561-7c4750074f84" width="auto" height="200"/> |
-| 8   | Fighting Spirit charge 4 | vca0008 | <img src="https://github.com/user-attachments/assets/0710bf6b-4781-468d-ba3d-89713263cf4c" width="auto" height="200"/> | <img src="https://github.com/user-attachments/assets/86fef314-231a-4018-a265-49a124cee6bc" width="auto" height="200"/> |
-| 9   | Fighting Spirit charge 5 | vca0009 | <img src="https://github.com/user-attachments/assets/d93454d2-3798-485e-a7ea-97d6cd514724" width="auto" height="200"/> | <img src="https://github.com/user-attachments/assets/2e26fd9d-4931-464b-8a68-3c2b89582d43" width="auto" height="200"/> |
-| 10  | Fighting Spirit charge 6 | vca0010 | <img src="https://github.com/user-attachments/assets/35550631-f216-4e1b-8ac2-14d474d00067" width="auto" height="200"/> | <img src="" width="auto" height="200"/> |
-| 11  | Fighting Spirit charge 7 | vca0011 | <img src="" width="auto" height="200"/> | <img src="" width="auto" height="200"/> |
-| 12  | Fighting Spirit charge 8 | vca0012 | <img src="" width="auto" height="200"/> | <img src="" width="auto" height="200"/> |
+|Num|Name|Type|False|True|
+|---|----|----|-----|----|
+|1|2025-06-1520-31-51-ezgif com-crop-video|vca0001|<img src="https://github.com/user-attachments/assets/fd13b6fe-2846-4928-80d0-e5edfb8af9ad" width="200" height="auto" />|<img src="https://github.com/user-attachments/assets/40caceec-7e3a-4607-a604-0698434bd694" width="200" height="auto" />|
+|2|2025-06-1520-31-40-ezgif com-crop-video|vca0002|<img src="https://github.com/user-attachments/assets/eac93c77-827c-4889-8a1d-c6111017c482" width="200" height="auto" />|<img src="https://github.com/user-attachments/assets/7732f171-6ca9-4f83-bd53-b87a659bc629" width="200" height="auto" />|
+|3|2025-06-1520-31-30-ezgif com-crop-video|vca0003|<img src="https://github.com/user-attachments/assets/32be1531-0bf5-42a6-adad-ff7dc6cae8fa" width="200" height="auto" />|<img src="https://github.com/user-attachments/assets/88c4d4f3-b068-4b25-b01d-1c4a483a82e2" width="200" height="auto" />|
+|4|2025-06-1520-31-20-ezgif com-crop-video|vca0004|<img src="https://github.com/user-attachments/assets/cb921e1e-1f6a-4dad-b734-e49f5f53d142" width="200" height="auto" />|<img src="https://github.com/user-attachments/assets/612e5e82-1063-4084-b9b4-a5a8a97aa0ad" width="200" height="auto" />|
+|5|2025-06-1520-31-03-ezgif com-crop-video|vca0005|<img src="https://github.com/user-attachments/assets/658d85da-56e8-44e7-8539-e29448f71614" width="200" height="auto" />|<img src="https://github.com/user-attachments/assets/c024561e-25ae-4b8c-9e9c-51be8fa2c9ee" width="200" height="auto" />|
+|6|2025-06-1520-31-14-ezgif com-crop-video|vca0006|<img src="https://github.com/user-attachments/assets/7e3fdcfe-43ad-4002-be59-efd8b016194b" width="200" height="auto" />|<img src="https://github.com/user-attachments/assets/dbf77ac2-b7bc-441c-b227-dcbcdcc6a277" width="200" height="auto" />|
+|7|2025-06-1520-30-47-ezgif com-crop-video|vca0007|<img src="https://github.com/user-attachments/assets/2e77f1e9-002f-4e45-96b0-c8927bac3e3b" width="200" height="auto" />|<img src="https://github.com/user-attachments/assets/7f702e4d-3f31-4d8b-8dc6-86a586517597" width="200" height="auto" />|
+|8|2025-06-1520-30-36-ezgif com-crop-video|vca0008|<img src="https://github.com/user-attachments/assets/a53e820a-1e53-4940-8f76-380c763e635b" width="200" height="auto" />|<img src="https://github.com/user-attachments/assets/b6a1b084-a782-4f93-b3b9-e0a733e3f531" width="200" height="auto" />|
+|9|2025-06-1520-30-25-ezgif com-crop-video|vca0009|<img src="https://github.com/user-attachments/assets/3f83a842-0879-434c-9739-86ad57675262" width="200" height="auto" />|<img src="https://github.com/user-attachments/assets/e944fa24-2bba-4f1b-ad51-279a6d34ff99" width="200" height="auto" />|
+|10|2025-06-1520-30-11-ezgif com-crop-video|vca0010|<img src="https://github.com/user-attachments/assets/d83849b8-74f5-408e-820a-2dcc34a351ce" width="200" height="auto" />|<img src="https://github.com/user-attachments/assets/807c7f6a-2209-400c-9a19-e3d057e0c6d8" width="200" height="auto" />|
+|11|2025-06-1520-30-21-ezgif com-crop-video|vca0011|<img src="https://github.com/user-attachments/assets/e4c25d23-a405-4901-b890-5d7a6b57ceef" width="200" height="auto" />|<img src="https://github.com/user-attachments/assets/4e0dac66-6a5b-46e9-87b3-c1957af4e35a" width="200" height="auto" />|
+|12|2025-06-1520-30-06-ezgif com-crop-video|vca0012|<img src="https://github.com/user-attachments/assets/1c7534ca-bffd-46d5-95f1-1c1f4ecaf27f" width="200" height="auto" />|<img src="https://github.com/user-attachments/assets/739dd999-93ce-4967-8311-c245c349bf52" width="200" height="auto" />|
+|13|2025-06-1520-29-52-ezgif com-crop-video|vca0013|<img src="https://github.com/user-attachments/assets/99897bec-bf6d-4b1d-9348-8103184848b7" width="200" height="auto" />|<img src="https://github.com/user-attachments/assets/9a3bd800-540a-41d0-b3c2-6113176dd483" width="200" height="auto" />|
 
 #### Fighting Spirit Animations
 * spirit_number = the Fighting Spirit number (example: vka0001 (Pegasus))
@@ -222,3 +223,5 @@ This function activates or deactivates the tornado effect on the field.
 ```squirrel
 CMND_BTL_ACTIVE_TORNADE(enable)
 ```
+
+
