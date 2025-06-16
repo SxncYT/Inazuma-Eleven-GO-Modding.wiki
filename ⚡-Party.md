@@ -1,5 +1,5 @@
 # ⚡ Party
-This page shows a summary about code functions related to battles/matches.
+This page shows a summary about code functions related to the party.
 
 ## AddParty
 This function adds a character to your party.
