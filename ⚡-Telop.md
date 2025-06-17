@@ -60,3 +60,17 @@ This function plays a cutscene video.
 ```squirrel
 PlayMovie(scene_script, scene_audio, false, false, false, EV_MOVIE_FADE_IN);
 ```
+
+## CMND_MAKE_CHILD_MENU_SCENE
+This function displays a menu screen.
+
+### Types of menu's
+| name | string |
+|------|--------|
+| Formation | "FormationMenu" |
+| Organize | "OrganizeMenu" |
+
+### Code
+```squirrel
+CMND_MAKE_CHILD_MENU_SCENE("OrganizeMenu");
+```
