@@ -20,10 +20,12 @@ This function creates a character for the overworld.
 * memory_string = a string of hex values used to store the data in (example: "\x0083g\x0083L\x0083kwD")
 * uniform_number = the shirt number on the uniform
 * uniform_id = the uniform used
+* param_1 = optional boolean to enable the gloves?
+* param_2 = optional boolean to enable the gloves?
 
 ### Code
 ```squirrel
-local Var = CreateEvLowMdlForNumber(memory_string, uniform_number, uniform_id);
+local Var = CreateEvLowMdlForNumber(memory_string, uniform_number, uniform_id, param_1, param_2);
 ```
 
 ## ResetEvLowMdlForCharaPlayer
@@ -207,3 +209,11 @@ SetHiMdlPosAndMotID(character_variable, character_position, [
 | 96  |      | <img src="https://github.com/user-attachments/assets/38d123a0-6dc2-453c-9402-b0cd86869575" alt="96" width="394"> |
 | 98  |      | <img src="https://github.com/user-attachments/assets/9a97d2a0-d90d-444e-bd6b-5d387a65335d" alt="98" width="394"> |
 | 99  |      | <img src="https://github.com/user-attachments/assets/688b1c9c-f82d-40e8-bf47-a583cd52145c" alt="99" width="394"> |
+
+## CMND_SET_DIRECTOR
+This function sets the player team's coach.
+
+### Code
+```squirrel
+CMND_SET_DIRECTOR("iim0002");
+```
