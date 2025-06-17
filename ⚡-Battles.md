@@ -225,9 +225,14 @@ CMND_BTL_CHANGE_UNIFORM(team, uniformId)
 ## CMND_BTL_CHANGR_MEMBER_POS
 This function positions a character on the field.
 
+### Information
+* team_side = the team (0: player team / 1: opponent team)
+* character_id = the character id (example: "para_cp0005")
+* team_position = the int position on the field
+
 ### Code
 ```squirrel
-CMND_BTL_CHANGR_MEMBER_POS(team, charaId, [x,y,rot])
+CMND_BTL_CHANGR_MEMBER_POS(team_side, character_id, team_position)
 ```
 
 ## CMND_BTL_END_MATCH
@@ -292,4 +297,153 @@ This function runs the tactics scene.
 ### Code
 ```squirrel
 RunTactics(tactic_script, attacking_team, defending_team);
+```
+
+## CMND_BTL_SET_SHOES_AND_GLOVE
+This function sets the shoes and gloves of a team.
+
+### Information
+* team_side = the team (0: player team / 1: opponent team)
+* shoes_id = the shoes id (example: "ssa0001")
+* gloves_id = the gloves id (example: "sga0001")
+
+### Code
+```squirrel
+CMND_BTL_SET_SHOES_AND_GLOVE(team_side, shoes_id, gloves_id);
+```
+
+## CMND_BTL_CHANGE_UNIFORM
+This function changes the uniform in a match for a character.
+
+### Information
+* team_side = the team (0: player team / 1: opponent team)
+* character_id = the character id (example: "para_cp0005")
+* uniform_id = the int uniform id
+* uniform_number = the int uniform number
+
+### Code
+```squirrel
+CMND_BTL_CHANGE_UNIFORM(team_side, character_id, uniform_id, uniform_number);
+```
+
+## CMND_BTL_SET_FORCE_WIN
+This function forces a character to win all duels.
+
+### Information
+* win_chance = boolean to enable/disable the force win
+* character_id = the character id (example: "para_cp0308")
+
+### Code
+```squirrel
+CMND_BTL_SET_FORCE_WIN(win_chance, character_id);
+```
+
+## CMND_BTL_SET_FORCE_TOUGH_ONLY_TP
+This function enables infinite TP for a character.
+
+### Information
+* tp_trigger = boolean to enable/disable the infinite TP
+* character_position = the int position of a character
+* team_side = the team (0: player team / 1: opponent team)
+
+### Code
+```squirrel
+CMND_BTL_SET_FORCE_TOUGH_ONLY_TP(tp_trigger, character_position, team_side, true);
+```
+
+## CMND_BTL_GET_RESULT
+This function returns a boolean of the match results
+
+### Code
+```squirrel
+CMND_BTL_GET_RESULT();
+```
+
+## CMND_BTL_SET_EVPARAM
+This function runs a script scene.
+
+### Code
+```squirrel
+CMND_BTL_SET_EVPARAM(42015000);
+```
+
+## CMND_BTL_SET_AVATER
+This function sets a Fighting Spirit to a character.
+
+### Information
+* character_id = the character id (example: "para_cp0005")
+* avatar_id = the avatar id (example: "ck0025")
+* team_side = the team (0: player team / 1: opponent team)
+
+### Code
+```squirrel
+CMND_BTL_SET_AVATER(character_id, avatar_id, team_side);
+```
+
+## CMND_BTL_SET_BALL_HAVE
+This function gives the ball to a character.
+
+### Information
+* team_side = the team (0: player team / 1: opponent team)
+* character_id = the character id (example: "para_cp0005")
+
+### Code
+```squirrel
+CMND_BTL_SET_BALL_HAVE(team_side, character_id);
+```
+
+## CMND_BTL_GET_POINT
+This function returns the points scored of a team.
+
+### Information
+* team_side = the team (0: player team / 1: opponent team)
+
+### Code
+```squirrel
+CMND_BTL_GET_POINT(team_side)
+```
+
+## CMND_BTL_GET_MATCH_TIME
+This function returns the current match time.
+
+### Code
+```squirrel
+CMND_BTL_GET_MATCH_TIME();
+```
+
+## CMND_BTL_ADD_POINT
+This function adds points to either teams.
+
+### Information
+* player_points = the player team's points added
+* opponent_points = the opponent team's points added
+
+### Code
+```squirrel
+CMND_BTL_ADD_POINT([
+		player_points,
+		opponent_points
+	]);
+```
+
+## CMND_BTL_SET_MATCH_RESTART
+This function restarts the match scene to having to click start again.
+
+### Code
+```squirrel
+CMND_BTL_SET_MATCH_RESTART(0);
+```
+
+## CMND_BTL_SET_POINT_HISTORY
+This functions stores the scored point to the goal log screen.
+
+### Information
+* team_side = the team (0: player team / 1: opponent team)
+* param = ??? (int)
+* point_time = the time scored (Store the current match time and  divide it by 60: time / 60)
+* character_id = the character who scored (example: "para_cp0308")
+
+### Code
+```squirrel
+CMND_BTL_SET_POINT_HISTORY(team_side, param, point_time, character_id);
 ```
