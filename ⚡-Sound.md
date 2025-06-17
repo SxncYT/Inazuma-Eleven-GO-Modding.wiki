@@ -48,3 +48,11 @@ This function checks whether the sound is playing.
 ```squirrel
 CMND_SND_IS_PLAYING(hMapSnd)
 ```
+
+## ScEventContinuousBGMAtMatch
+This function continues the selected sound track in a match.
+
+### Code
+```squirrel
+ScEventContinuousBGMAtMatch("M_05");
+```
