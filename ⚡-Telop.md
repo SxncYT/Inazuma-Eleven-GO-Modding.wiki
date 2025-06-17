@@ -49,6 +49,14 @@ This function shows the story progress chart.
 ShowStoryChart();
 ```
 
+## GameOver
+This function displays the game over screen and returs the player to the title screen.
+
+### Code
+```squirrel
+GameOver();
+```
+
 ## PlayMovie
 This function plays a cutscene video.
 
