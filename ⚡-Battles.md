@@ -254,4 +254,42 @@ This function activates or deactivates the tornado effect on the field.
 CMND_BTL_ACTIVE_TORNADE(enable)
 ```
 
+## CMND_GET_PARAM_ID_RANDOM
+This function gets a random character id.
 
+### Information
+* team_side = the team's character (0: player team / 1: opponent team)
+* param = boolean
+* character_id = all these parameters include characters (example: "para_cp0302")
+_Note: you can use as many character_id as you need to fill in the array._
+
+### Code
+```squirrel
+local tacs_id_5 = CMND_GET_PARAM_ID_RANDOM(team_side, param, character_id);
+```
+
+## CreateEvLowMdlForMatchNoBustup
+This function creates a character for the match.
+
+### Information
+* name_string = the name for the object (example: "tacs1L")
+* character_id = the character id or generated random character
+* team_side = the team's character (0: player team / 1: opponent team)
+
+### Code
+```squirrel
+local tacs1 = CreateEvLowMdlForMatchNoBustup(name_string, isEvUpperDisp, character_id, team_side);
+```
+
+## RunTactics
+This function runs the tactics scene.
+
+### Information
+* tactic_script = the tactic used (example: "wht0010")
+* attacking_team = the attacking characters array (variable)
+* defending_team = the defending characters array (variable)
+
+### Code
+```squirrel
+RunTactics(tactic_script, attacking_team, defending_team);
+```
