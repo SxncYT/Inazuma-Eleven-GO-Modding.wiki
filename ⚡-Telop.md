@@ -74,3 +74,11 @@ This function displays a menu screen.
 ```squirrel
 CMND_MAKE_CHILD_MENU_SCENE("OrganizeMenu");
 ```
+
+## CMND_IS_RUN_CHILD_SCENE
+This function checks whether a menu scene is running.
+
+### Code
+```squirrel
+CMND_IS_RUN_CHILD_SCENE()
+```
