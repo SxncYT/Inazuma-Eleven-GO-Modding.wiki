@@ -52,10 +52,10 @@ CMND_MESWIN_GET_SEL()
 This function display a monologue scene.
 
 ### Information
-* dialogue_script = the dialogue script string (example: "ev200")
+* speech_id = the speech id (example: "ev200")
 * dialogue_screen = the screen the dialogue is displayed on (SCREEN_A: top screen / SCREEN_B: bottom screen)
 
 ### Code
 ```squirrel
-CreateMonologue(dialogue_script, dialogue_screen);
+CreateMonologue(speech_id, dialogue_screen);
 ```
