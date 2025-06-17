@@ -50,7 +50,7 @@ ShowStoryChart();
 ```
 
 ## GameOver
-This function displays the game over screen and returs the player to the title screen.
+This function displays the game over screen and returns the player to the title screen.
 
 ### Code
 ```squirrel
