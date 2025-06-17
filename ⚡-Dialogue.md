@@ -47,3 +47,10 @@ whether the variable is 1 (No) or 0 (Yes).
 ```squirrel
 CMND_MESWIN_GET_SEL()
 ```
+
+## CreateMonologue
+This function display a monologue scene.
+
+### Code
+```squirrel
+```
