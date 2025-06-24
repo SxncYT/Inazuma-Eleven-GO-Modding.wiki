@@ -6,14 +6,14 @@ This function adds a character to your party.
 
 ### Information
 * character_id = the character id
-* param_1 = ??? boolean
-* param_2 = ??? boolean
-* param_3 = ??? boolean
+* party_lock = key member of the team (boolean)
+* spirit_enable = Fighting Spirit enabled (boolean)
+* spirit_lock = Fighting Spirit locked (boolean)
 * level = the level of the character
 
 ### Code
 ```squirrel
-AddParty(character_id, param_1, param_2, param_3, level)
+AddParty(character_id, party_lock, spirit_enable, spirit_lock, level)
 ```
 
 ## CMND_ADD_PARTY
