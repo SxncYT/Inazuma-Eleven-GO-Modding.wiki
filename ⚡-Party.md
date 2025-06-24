@@ -5,7 +5,7 @@ This page shows a summary about code functions related to the party.
 This function adds a character to your party.
 
 ### Information
-* character_id = the character id
+* character_id = the character id (example: "para_cp0008")
 * party_lock = key member of the team (boolean)
 * spirit_enable = Fighting Spirit enabled (boolean)
 * spirit_lock = Fighting Spirit locked (boolean)
