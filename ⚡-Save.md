@@ -11,5 +11,5 @@ This function gives the option to save the game.
 
 ### Code
 ```squirrel
-SaveRun(param, saved_map, [saved_position]);
+SaveRun(phase_num, saved_map, [saved_position]);
 ```
