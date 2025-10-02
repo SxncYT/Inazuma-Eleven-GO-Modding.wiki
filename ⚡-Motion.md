@@ -3,7 +3,7 @@ This page shows a summary about code functions related to showing character moti
 
 Num | Code | Preview
 -- | -- | --
-1 | "\x0097\x00a7\x0082\x00bf01" | <img src="motion_001-ezgif.com-video-to-gif-converter.gif" alt="11" width="394"> > 
+1 | "\x0097\x00a7\x0082\x00bf01" | <img src="motion_001-ezgif.com-video-to-gif-converter.gif" alt="11" width="394"> | 
 2 | "\x0095\x00e0\x0082\x00ab\x0091O01" |  
 3 | "\x0097\x00a7\x0082\x00bf07" |  
 4 | "\x008e\x00e8\x0082\x00f0\x0090U\x0082\x00e901" |  
