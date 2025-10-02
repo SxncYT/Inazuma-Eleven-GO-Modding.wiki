@@ -3,9 +3,7 @@ This page shows a summary about code functions related to showing character moti
 
 Num | Preview| Code|
 -- | -- | -- |
-1 | <img src="https://github.com/SxncYT/Inazuma-Eleven-GO-Modding/blob/main/motion_001-ezgif.com-video-to-gif-converter.gif" alt="motion" width="394"> | ```squirrel
-\x0097\x00a7\x0082\x00bf01
-``` | 
+1 | <img src="https://github.com/SxncYT/Inazuma-Eleven-GO-Modding/blob/main/motion_001-ezgif.com-video-to-gif-converter.gif" alt="motion" width="394"> | "\x0097\x00a7\x0082\x00bf01" | 
 2 | "\x0095\x00e0\x0082\x00ab\x0091O01" |  
 3 | "\x0097\x00a7\x0082\x00bf07" |  
 4 | "\x008e\x00e8\x0082\x00f0\x0090U\x0082\x00e901" |  
